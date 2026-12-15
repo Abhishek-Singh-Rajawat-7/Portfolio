@@ -236,3 +236,7 @@ box-shadow:0 -3px 0 var(--bc),0 3px 0 var(--bc),-3px 0 0 var(--bc),3px 0 0 var(-
 /* PLAY is the main button */
 .btn.primary{background:var(--bc);color:#000!important}
 .btn.primary:hover{filter:brightness(1.2)}
+
+/* buttons: one row across the card; on phones PLAY + VIDEO, then GITHUB below */
+.idb .acts{grid-column:1/-1}
+@media(max-width:560px){.acts{display:grid;grid-template-columns:repeat(2,max-content)}}
