@@ -232,3 +232,7 @@ box-shadow:0 -3px 0 var(--bc),0 3px 0 var(--bc),-3px 0 0 var(--bc),3px 0 0 var(-
 .fbs a{color:var(--d);text-decoration:underline}
 .fbs a:hover{color:var(--c)}
 .btn:disabled{opacity:.6;pointer-events:none}
+
+/* PLAY is the main button */
+.btn.primary{background:var(--bc);color:#000!important}
+.btn.primary:hover{filter:brightness(1.2)}
